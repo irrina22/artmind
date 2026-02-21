@@ -1,0 +1,49 @@
+{
+  "art_styles": [
+    {
+      "art_style": "Ван Гог",
+      "keywords": ["van gogh style", "thick brushstrokes", "swirling skies", "vibrant colors", "post-impressionism", "expressive"],
+      "description": "Характеризуется густыми, экспрессивными мазками, яркими цветами и искаженными перспективами. Эмоциональная насыщенность.",
+      "example_prompts": [
+        "Звездная ночь над городом в стиле Ван Гога",
+        "Поле подсолнухов с драматичным небом, стиль ван гога"
+      ]
+    },
+    {
+      "art_style": "Импрессионизм",
+      "keywords": ["impressionism", "soft brushstrokes", "light and airy", "outdoor scenes", "capture of moment", "claude monet"],
+      "description": "Стремление запечатлеть мимолетное впечатление, игра света и тени. Дрожащие мазки.",
+      "example_prompts": [
+        "Водяные лилии в пруду, импрессионизм",
+        "Сцена в парке солнечным утром, в стиле Моне"
+      ]
+    },
+    {
+      "art_style": "Кубизм",
+      "keywords": ["cubism", "geometric shapes", "fragmented objects", "multiple perspectives", "abstract", "pablo picasso"],
+      "description": "Деконструкция объектов на геометрические формы. Одновременное изображение нескольких точек зрения.",
+      "example_prompts": [
+        "Портрет женщины, разложенный на геометрические фигуры, кубизм",
+        "Гитара и скрипка в кубистическом стиле"
+      ]
+    },
+    {
+      "art_style": "Сюрреализм",
+      "keywords": ["surrealism", "dreamlike", "bizarre", "unexpected juxtapositions", "salvador dali", "impossible scenes"],
+      "description": "Изображение ирреального, сновидений и подсознательного. Парадоксальные сочетания форм.",
+      "example_prompts": [
+        "Плавящиеся часы на пустынном пляже, сюрреализм",
+        "Слон на паукообразных ногах, идущий по облакам"
+      ]
+    },
+    {
+      "art_style": "Японская гравюра Укиё-э",
+      "keywords": ["ukiyo-e", "woodblock print", "japanese art", "flat areas of color", "strong outlines", "hokusai"],
+      "description": "Плоские области цвета, четкие контуры, графичность. Часто изображает природу и сцены из жизни.",
+      "example_prompts": [
+        "Большая волна в стиле японской гравюры",
+        "Цапля в цветущей сакуре, укиё-э"
+      ]
+    }
+  ]
+}
